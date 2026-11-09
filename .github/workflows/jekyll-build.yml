@@ -34,6 +34,8 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: .ruby-version
+          # sass-embedded's Linux package requires RubyGems >= 3.3.22.
+          rubygems: "3.3.27"
           # Bundler >= 2.5 requires Ruby >= 3.2, so on Ruby 2.7 we must pin
           # to the last compatible release (2.4.22).
           bundler: "2.4.22"
