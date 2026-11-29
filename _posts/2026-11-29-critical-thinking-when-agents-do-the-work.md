@@ -6,17 +6,19 @@ date: '2026-11-29 10:00:00 +0800'
 tags: AI 翻译
 ---
 
-双语对照阅读版：[https://acnn9yjcuvu2.doubao.link/app/app_17jze5c9pz0](https://acnn9yjcuvu2.doubao.link/app/app_17jze5c9pz0)
-
 > 你可以把工作和大部分审计交出去，但责任不能交出去。
 >
 > You may offload the work and much of the auditing, but not the accountability.
 
-**Critical thinking when agents do the work**
+原文作者 **Addy Osmani**，发表于 2026 年 11 月 3 日，约 27 分钟读完。
 
-原文作者 **Addy Osmani**，发表于 2026 年 11 月 3 日，约 27 分钟读完。[公开原文](https://x.com/addyosmani/article/2117512471930167377)
+[公开原文](https://x.com/addyosmani/article/2117512471930167377)
+[双语对照](https://acnn9yjcuvu2.doubao.link/app/app_17jze5c9pz0)
+
 
 **翻译说明**：按所提供文本逐句翻译，并对照公开原文补齐因链接丢失而缺失的词语和句子。正文按“英文原文一句、中文译文一句”排列，保留原有章节与重点。
+
+# Critical thinking when agents do the work
 
 ## Opening 引言
 
