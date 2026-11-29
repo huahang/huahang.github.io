@@ -24,7 +24,7 @@ Back in the day, critical thinking was taught as approaching new info with humbl
 
 Still true, but **increasingly, nothing in my day-to-day forces critical thinking on me now that so much of my work runs through agents**.
 
-这一点今天仍然成立。但 **现在，我的大部分工作都由智能体完成。日常生活中，几乎没有什么会再逼我进行批判性思考，而且这种情况越来越普遍。**
+这一点今天仍然成立。但**现在，我的大部分工作都由智能体完成。日常生活中，几乎没有什么会再逼我进行批判性思考，而且这种情况越来越普遍。**
 
 For the engineers and product people who have fully bought into agentic workflows (running multiple sessions in parallel and expecting the models to improve), I'm here to say: I'm a big fan of these tools.
 
@@ -772,7 +772,7 @@ Keep doing the ones you're not willing to let go.
 
 ## What to bring with you 你需要带走的要点
 
-### 01 主动选择。 Be intentional.
+### 01 Be intentional. 主动选择。
 
 An agent can quiz you, interview you and show you its evidence, but only if you set that up.
 
@@ -782,19 +782,19 @@ So set it up.
 
 所以，去设置好。
 
-### 02 诚实面对你在连续谱上的位置。 Be honest about your place on the spectrum.
+### 02 Be honest about your place on the spectrum. 诚实面对你在连续谱上的位置。
 
 If you can't explain the answer, even with an agent's help, you've surrendered it.
 
 如果借助智能体你也解释不清答案，你就已经认知投降。
 
-### 03 先有假设。 Have a hypothesis.
+### 03 Have a hypothesis. 先有假设。
 
 Formulate one before asking, even if it's bad.
 
 提问之前先形成假设，即使假设不好。
 
-### 04 绿色检查标记只代表一件事。 A green check means one thing.
+### 04 A green check means one thing. 绿色检查标记只代表一件事。
 
 What did it check?
 
@@ -804,25 +804,25 @@ What did it not check?
 
 它没有检查什么？
 
-### 05 寻找证据。 Look for evidence.
+### 05 Look for evidence. 寻找证据。
 
 Read what it ran and what it returned before reading the summary.
 
 看摘要之前，先看它运行了什么、返回了什么。
 
-### 06 通过阅读，弄清它做了什么决定。 Read to know what decisions it made.
+### 06 Read to know what decisions it made. 通过阅读，弄清它做了什么决定。
 
 What did it decide for you?
 
 它替你决定了什么？
 
-### 07 精心写好提示词。 Craft your prompt.
+### 07 Craft your prompt. 精心写好提示词。
 
 How you write what you prompt shows how much you understood the problem.
 
 你怎么写提示词，体现你对问题理解有多深。
 
-### 08 设定标准，坚持执行。 Set a bar, and stick to it.
+### 08 Set a bar, and stick to it. 设定标准，坚持执行。
 
 If you wouldn't put your name on it, it doesn't go out.
 
@@ -840,11 +840,11 @@ Let me know if that changes the way you read the output.
 
 如果这改变了你阅读输出的方式，请告诉我。
 
-- 独立思考。Think independently.
+- Think independently. 独立思考。
 
-- 提出更好的问题。Ask better questions.
+- Ask better questions. 提出更好的问题。
 
-- 为结果负责。Take responsibility for the outcome.
+- Take responsibility for the outcome. 为结果负责。
 
 ---
 
