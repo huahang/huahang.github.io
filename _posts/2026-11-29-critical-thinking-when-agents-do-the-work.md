@@ -6,6 +6,8 @@ date: '2026-11-29 10:00:00 +0800'
 tags: AI 翻译
 ---
 
+双语对照阅读版：[https://acnn9yjcuvu2.doubao.link/app/app_17jze5c9pz0](https://acnn9yjcuvu2.doubao.link/app/app_17jze5c9pz0)
+
 > 你可以把工作和大部分审计交出去，但责任不能交出去。
 >
 > You may offload the work and much of the auditing, but not the accountability.
